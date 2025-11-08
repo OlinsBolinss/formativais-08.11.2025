@@ -10,7 +10,7 @@ let circleFerence = 2 * PI * radius
 let asdasd = inputfield.value / 2
 resultContainer.innerHTML =`<p> Riņķa laukums ir: ${area} </p>
 <p> Riņķa līnijas garums ir: ${circleFerence} </p>
-<p> atbilde ir: ${asdasd}`
+<p> Izdalitā atbilde ir: ${asdasd}`
  }
 
 
