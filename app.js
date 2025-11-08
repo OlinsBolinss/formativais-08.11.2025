@@ -7,7 +7,10 @@ calcbutton.addEventListener ("click", listenerfunction);
 let radius = inputfield.value;
 let area = PI * inputfield.value * radius
 let circleFerence = 2 * PI * radius
-console.log 
+let asdasd = inputfield.value / 2
+resultContainer.innerHTML =`<p> Riņķa laukums ir: ${area} </p>
+<p> Riņķa līnijas garums ir: ${circleFerence} </p>
+<p> atbilde ir: ${asdasd}`
  }
 
 
